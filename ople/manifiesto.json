@@ -1,7 +1,7 @@
 {
   "esquema": 1,
   "generado": "2026-11-11T13:30:41-06:00",
-  "total": 62392,
+  "total": 62405,
   "entidades": [
     {
       "clave": "ags",
@@ -67,13 +67,14 @@
       "clave": "chih",
       "entidad": "Chihuahua",
       "estatus": "parcial (fuentes públicas sin captcha)",
-      "acuerdos": 645,
+      "acuerdos": 658,
       "corte": "2026-10-08",
-      "sha256": "1a592b8de966f0f2e7047393609247e9150c80ff4469ba1101c1db81ed479432",
-      "bytes": 63410,
+      "sha256": "5c261d5b3c09b78d7bb83d85906f5e9f751d05ba47411c3eee8cf394e96b28c2",
+      "bytes": 65873,
       "fuentes": [
         "transparencia A83-XIII + Periódico Oficial",
         "transparencia A83-XIII",
+        "sitio IEE (enlace en página pública)",
         "Periódico Oficial"
       ]
     },
