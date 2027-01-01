@@ -1,7 +1,7 @@
 {
   "esquema": 1,
   "generado": "2026-12-31T19:28:51-06:00",
-  "total": 63866,
+  "total": 63865,
   "entidades": [
     {
       "clave": "ags",
@@ -69,8 +69,8 @@
       "estatus": "parcial (fuentes públicas sin captcha)",
       "acuerdos": 669,
       "corte": "2026-10-08",
-      "sha256": "3943c4b9379aeaaa3a991a72b73f83f77214120baebfe83bbf57db8b037b8ee9",
-      "bytes": 67962,
+      "sha256": "b386d57ff041a1161d4852967442fed1f8bd7df55cf6460928584eb896098271",
+      "bytes": 67879,
       "fuentes": [
         "transparencia A83-XIII + Periódico Oficial",
         "transparencia A83-XIII",
@@ -82,10 +82,10 @@
       "clave": "cdmx",
       "entidad": "Ciudad de México",
       "estatus": "capturado",
-      "acuerdos": 1506,
+      "acuerdos": 1505,
       "corte": "2026-11-19",
-      "sha256": "68b165e7e51ec777d02ae7dd200f7f3df116befa8125e94556c4aa699066feff",
-      "bytes": 129519,
+      "sha256": "e83d1d2dbc9beeb26165b6cdedabc601b690b8259a8dbf8795cebe07a67fa545",
+      "bytes": 128708,
       "fuentes": [
         "IECM"
       ]
