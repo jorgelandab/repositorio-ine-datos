@@ -1,7 +1,7 @@
 {
   "esquema": 1,
-  "generado": "2026-11-11T13:30:41-06:00",
-  "total": 62405,
+  "generado": "2026-12-31T19:28:51-06:00",
+  "total": 63866,
   "entidades": [
     {
       "clave": "ags",
@@ -9,8 +9,8 @@
       "estatus": "capturado",
       "acuerdos": 405,
       "corte": "2026-10-28",
-      "sha256": "637201521cc72bd0e607e9da1eed9932af6c393130937d6eddd00ff56524069b",
-      "bytes": 44423,
+      "sha256": "d9add9d656a03e204e5f8e349a7f01c2acf005bc18bbac6649403d1627827fd9",
+      "bytes": 44424,
       "fuentes": [
         "IEE Aguascalientes"
       ]
@@ -21,8 +21,8 @@
       "estatus": "capturado",
       "acuerdos": 2488,
       "corte": "2026-10-29",
-      "sha256": "6da66f866376ecee911a68450ba60d62e508a14360a28c2da3970254c885b032",
-      "bytes": 188716,
+      "sha256": "343366bff1d79e944cc9248c6fed6e3d1d833a6736003e516f921bd376277041",
+      "bytes": 188717,
       "fuentes": [
         "IEEBC"
       ]
@@ -33,8 +33,8 @@
       "estatus": "capturado",
       "acuerdos": 1688,
       "corte": "2026-10-29",
-      "sha256": "2bbc4934ea056184e0d4a4ce9ecd55e04863d51f44be3a240538a8c32ca2bcd2",
-      "bytes": 157679,
+      "sha256": "b30e4e350e53146a588f473313af67c1fc94dd03f2f06d7ebc148904aa90980a",
+      "bytes": 157681,
       "fuentes": [
         "IEEBCS"
       ]
@@ -45,8 +45,8 @@
       "estatus": "capturado",
       "acuerdos": 1197,
       "corte": "2026-10-28",
-      "sha256": "38d151fe71ddeb256a79f26144d4c15035b9cabf1d65d98b86f0a49a6e721e77",
-      "bytes": 107953,
+      "sha256": "1be6a05014e2d25331bc0eb82d18ea9ddcc0cc1c30ad256d2edf4649e084f51e",
+      "bytes": 107954,
       "fuentes": [
         "IEEC"
       ]
@@ -57,8 +57,8 @@
       "estatus": "capturado",
       "acuerdos": 2170,
       "corte": "2026-10-29",
-      "sha256": "12804318dd22c1de34a6c02cb83a7b3dd6d972b3b3a3b36e488bbff947756919",
-      "bytes": 209596,
+      "sha256": "c9145f92e9d1013031cfbf795f6495875f556d4f0f7069146914215abbf90f53",
+      "bytes": 209598,
       "fuentes": [
         "IEPC Chiapas"
       ]
@@ -67,10 +67,10 @@
       "clave": "chih",
       "entidad": "Chihuahua",
       "estatus": "parcial (fuentes públicas sin captcha)",
-      "acuerdos": 658,
+      "acuerdos": 669,
       "corte": "2026-10-08",
-      "sha256": "5c261d5b3c09b78d7bb83d85906f5e9f751d05ba47411c3eee8cf394e96b28c2",
-      "bytes": 65873,
+      "sha256": "3943c4b9379aeaaa3a991a72b73f83f77214120baebfe83bbf57db8b037b8ee9",
+      "bytes": 67962,
       "fuentes": [
         "transparencia A83-XIII + Periódico Oficial",
         "transparencia A83-XIII",
@@ -81,11 +81,11 @@
     {
       "clave": "cdmx",
       "entidad": "Ciudad de México",
-      "estatus": "capturado parcial (captura lenta en curso; captcha antibot)",
-      "acuerdos": 56,
-      "corte": "2026-10-29",
-      "sha256": "fe9127d18078a63db690b450037cd2385a459d37d8f8752b8cef9a1dfb2f0bbf",
-      "bytes": 6249,
+      "estatus": "capturado",
+      "acuerdos": 1506,
+      "corte": "2026-11-19",
+      "sha256": "68b165e7e51ec777d02ae7dd200f7f3df116befa8125e94556c4aa699066feff",
+      "bytes": 129519,
       "fuentes": [
         "IECM"
       ]
@@ -96,7 +96,7 @@
       "estatus": "capturado",
       "acuerdos": 1501,
       "corte": "2024",
-      "sha256": "5d1d826a4d04f797a615fe4b790479032708d8abc92e89b986e51b78ca3b8111",
+      "sha256": "ea931d7ce1c4c7cfd9c77c0b80c80c18e294b28a67832fd5fde00e636e8ab125",
       "bytes": 74710,
       "fuentes": [
         "IEC Coahuila"
@@ -108,8 +108,8 @@
       "estatus": "capturado",
       "acuerdos": 1276,
       "corte": "2026-10-28",
-      "sha256": "280007da9c1d489dd27e2c0028b3e55881d8c869750bbd9bdde836fc338667cd",
-      "bytes": 111117,
+      "sha256": "f463392fd56a3ecd7288db2b6ca0b8bc97b1b9dd160b0209c1117430468f104a",
+      "bytes": 111119,
       "fuentes": [
         "IEE Colima"
       ]
@@ -120,8 +120,8 @@
       "estatus": "capturado",
       "acuerdos": 1278,
       "corte": "2026",
-      "sha256": "255ae988e6e2141cc2973ba6aa1335ae59d490a92a26df2a651a60d9f59d6eba",
-      "bytes": 90567,
+      "sha256": "fd2385fa3923e2ee7dd59904a9972b57edcabaef415f4bdaaa07dd46b4fe3600",
+      "bytes": 90569,
       "fuentes": [
         "IEPC Durango"
       ]
@@ -132,8 +132,8 @@
       "estatus": "capturado",
       "acuerdos": 3537,
       "corte": "2026-10-28",
-      "sha256": "cbd3feedff2b14ab07fcef86176054228f8e8adfec5ee81121344c207de66bee",
-      "bytes": 212558,
+      "sha256": "334b924d526757a3bf98ff98525ef42d6e3f2083597f902f53f441a50c574527",
+      "bytes": 212561,
       "fuentes": [
         "IEEM"
       ]
@@ -144,8 +144,8 @@
       "estatus": "capturado",
       "acuerdos": 1921,
       "corte": "2026-10-25",
-      "sha256": "c7b8082d04407dfef6c4aee19a222acaf9b15e40f0abb42f8fa9157e7d8d743f",
-      "bytes": 175015,
+      "sha256": "8396932a0a746ac9c794702125e5d269a17a28263fd0c7f5fba2d44ed4c843c0",
+      "bytes": 175017,
       "fuentes": [
         "IEEG"
       ]
@@ -156,8 +156,8 @@
       "estatus": "capturado",
       "acuerdos": 1716,
       "corte": "2026-10-29",
-      "sha256": "1a8e000dca9c894d59eeaece99005b1ab6819e355598db5872f79e1935cbd0d0",
-      "bytes": 193676,
+      "sha256": "ec178de28ea9db316d741a8871184a9cdb0c375f5616099d6f209605adebc5a4",
+      "bytes": 193677,
       "fuentes": [
         "IEPC Guerrero"
       ]
@@ -168,8 +168,8 @@
       "estatus": "capturado",
       "acuerdos": 1700,
       "corte": "2026-10-29",
-      "sha256": "a4daeaa48b7dd4eee176d976ec56e0ee54da0c34dbcaed9c041a491199a659d9",
-      "bytes": 115604,
+      "sha256": "e799063f099f5b98973587d8b8a864d39262997f9c2f8fab16e45771c449142e",
+      "bytes": 115605,
       "fuentes": [
         "IEEH"
       ]
@@ -180,8 +180,8 @@
       "estatus": "capturado",
       "acuerdos": 1148,
       "corte": "2026-10-23",
-      "sha256": "8c7d199ce9c63da133efa9c5992fabf1436d674756a419cd54fce4f57b35d946",
-      "bytes": 59805,
+      "sha256": "1e107b7c83441828db72a0d6d8064f50c042c480115c549b67e50f57a89e6324",
+      "bytes": 59806,
       "fuentes": [
         "IEPC Jalisco"
       ]
@@ -192,7 +192,7 @@
       "estatus": "capturado",
       "acuerdos": 2646,
       "corte": "2026-10-20",
-      "sha256": "0df81c1857ea0f23314a547d87edc280d818dfd402a139077b930886376d72a9",
+      "sha256": "ffbd3bb13b6c8eaffc8d8d08eaa7c324ef48b350c86519fd36060f46cab8f75d",
       "bytes": 179195,
       "fuentes": [
         "IEM"
@@ -204,7 +204,7 @@
       "estatus": "capturado",
       "acuerdos": 4461,
       "corte": "2026-10-28",
-      "sha256": "e89c14b92c83fd86d106dfe41558fdafa020b046f96413d8e01085687ccf74ac",
+      "sha256": "b33d3de9ea901bd4b35dfb0b6adbaad1b7b164906d662cf8334a75745992cb68",
       "bytes": 107338,
       "fuentes": [
         "IMPEPAC"
@@ -216,8 +216,8 @@
       "estatus": "capturado",
       "acuerdos": 1898,
       "corte": "2026-10-26",
-      "sha256": "453d2676a65728e7a44db87c6b653b20f61b291ae69fe32879482d0f23ea799b",
-      "bytes": 133102,
+      "sha256": "1f23d493675a7fcfad9731b8d1826b41dbc9a9b933ee046f3b8a231f92c0499f",
+      "bytes": 133103,
       "fuentes": [
         "IEEN"
       ]
@@ -228,8 +228,8 @@
       "estatus": "capturado",
       "acuerdos": 2723,
       "corte": "2026-10-29",
-      "sha256": "304018028f70fac179294c7ed224194b5e6e22664210c514e383114d91071b34",
-      "bytes": 193303,
+      "sha256": "0002760227d417804000882448f81778745c550bd2bb4d662814ccac00d09d4d",
+      "bytes": 193306,
       "fuentes": [
         "IEEPCNL"
       ]
@@ -240,8 +240,8 @@
       "estatus": "capturado",
       "acuerdos": 3779,
       "corte": "2026-10-26",
-      "sha256": "568b97f08e2785a1dfd3d1f22deecb337109de989f5fb08f0604b8403d84d4a5",
-      "bytes": 223167,
+      "sha256": "e967696bc1231173501af9019fada4c93db5fabb6e7540fe88da3e66650bf860",
+      "bytes": 223168,
       "fuentes": [
         "IEEPCO"
       ]
@@ -252,8 +252,8 @@
       "estatus": "capturado",
       "acuerdos": 2193,
       "corte": "2026-10-30",
-      "sha256": "47c965911b6ed9c359a4063c2effda1000dbc744399dd195556942647b56dc63",
-      "bytes": 155457,
+      "sha256": "352db5f8e2f524fb69684740f3b5bcb428e88b71b4765b5652f18d503d481f8e",
+      "bytes": 155458,
       "fuentes": [
         "IEE Puebla"
       ]
@@ -264,8 +264,8 @@
       "estatus": "capturado",
       "acuerdos": 2521,
       "corte": "2026-10-31",
-      "sha256": "9b1fe43f6ed7300c6bf83daca4c50fc6c3410146311882a8bbbc3cb77808b8a1",
-      "bytes": 160862,
+      "sha256": "918b9ec51801aa454b4a5148b085bff8324d834fd71f77e6d13c5425049db0b8",
+      "bytes": 160864,
       "fuentes": [
         "IEEQ"
       ]
@@ -276,8 +276,8 @@
       "estatus": "capturado",
       "acuerdos": 1763,
       "corte": "2026-10-29",
-      "sha256": "9a6176767b26292c310429a7862d4d28de41886db6ed612e458c63ceba786f25",
-      "bytes": 40179,
+      "sha256": "880ffcf94f0323db232e2aa441835e545d7c9484135a4544c7eb7b4e82994fda",
+      "bytes": 40181,
       "fuentes": [
         "IEQROO"
       ]
@@ -288,8 +288,8 @@
       "estatus": "capturado",
       "acuerdos": 1832,
       "corte": "2026-10-27",
-      "sha256": "0aaab7e703600ea70ed2b1d5b73af2293daadb6857baa6a6422cc4ff5a98df75",
-      "bytes": 166781,
+      "sha256": "b87316e4ccea454c3a08ab7d31842591bf08eef10db0fbde3ac812f781b6d22e",
+      "bytes": 166783,
       "fuentes": [
         "CEEPAC"
       ]
@@ -300,8 +300,8 @@
       "estatus": "capturado",
       "acuerdos": 766,
       "corte": "2026-10-28",
-      "sha256": "d96782793d66815d48765c863299b02a0cf405377b6b7e734e68ea05f7b04a10",
-      "bytes": 78396,
+      "sha256": "cafdd126b475dd458315a9d14f816eec7a0db7339b6993fbb47d549755125dec",
+      "bytes": 78397,
       "fuentes": [
         "IEES Sinaloa"
       ]
@@ -312,8 +312,8 @@
       "estatus": "capturado",
       "acuerdos": 3201,
       "corte": "2026-10-15",
-      "sha256": "a6729d7f27948cc845156a70f22652a9fdac8bf94d52ce0f2b0829d15ae9eb15",
-      "bytes": 202060,
+      "sha256": "cc4693d3f80e860c157063a54897a496ab2112cfdab698bd5471d6cb5fd3095c",
+      "bytes": 202062,
       "fuentes": [
         "IEE Sonora"
       ]
@@ -324,8 +324,8 @@
       "estatus": "capturado",
       "acuerdos": 996,
       "corte": "2026-10-15",
-      "sha256": "da305f2762778d5c78b36e5099ba97db52847100fd543d7ea450033826789b91",
-      "bytes": 104239,
+      "sha256": "bea00e9b2d6ce35db3382921ff28dc18fb5c3fd0c582fc9470026572842a0d72",
+      "bytes": 104242,
       "fuentes": [
         "IEPCT"
       ]
@@ -336,8 +336,8 @@
       "estatus": "capturado",
       "acuerdos": 1360,
       "corte": "2026-10-27",
-      "sha256": "07b6cb8b7f9fd99d72ec13682a605d24ef354d33b728f98e95993657dc628b9b",
-      "bytes": 130178,
+      "sha256": "6d0409b194e58bbb97543dc78352755ce1e4546a8d5b8b99bfa0382f2a0c3445",
+      "bytes": 130181,
       "fuentes": [
         "IETAM"
       ]
@@ -348,8 +348,8 @@
       "estatus": "capturado",
       "acuerdos": 1728,
       "corte": "2026",
-      "sha256": "74bb09bc52a6cdfe6af120c4d65d4b39b40ded15f0200da87e3680b200a563d6",
-      "bytes": 80251,
+      "sha256": "1864e32a93b82fc3e85ee2222a6e064faf1b39aa53709b36e625c2162c77a8a6",
+      "bytes": 80255,
       "fuentes": [
         "ITE"
       ]
@@ -360,8 +360,8 @@
       "estatus": "capturado",
       "acuerdos": 3796,
       "corte": "2026-10-28",
-      "sha256": "95ac494c1f107090d2edbe728c97f09ed8e9062e60800e145e093eeb7c5fbebf",
-      "bytes": 315004,
+      "sha256": "bea987c51f28f8b05d08fab8f765ebc1b1f6f6c45ab6333be15f1de673350311",
+      "bytes": 315006,
       "fuentes": [
         "OPLEV"
       ]
@@ -372,7 +372,7 @@
       "estatus": "capturado",
       "acuerdos": 2153,
       "corte": "2026-10-14",
-      "sha256": "c68239139fc4efe05d5319279d017f847b6a59e5c89df3baef04a5a8e383720f",
+      "sha256": "bce110937733e4bd1f27e9df5eef1cc41c4fcafa59c5f25f09e45c0d892e4eeb",
       "bytes": 135948,
       "fuentes": [
         "IEPAC Yucatán",
@@ -385,8 +385,8 @@
       "estatus": "capturado",
       "acuerdos": 1850,
       "corte": "2026-10-29",
-      "sha256": "4e484f29d78591ce17f5617fd0ecc1b90fcb03dcad757d1cff8f5610c0a7baf0",
-      "bytes": 219976,
+      "sha256": "aff4639e2baf39aaf288dc78e2484a6e633dd37657a5b6425f887d6ed234ac0c",
+      "bytes": 219977,
       "fuentes": [
         "IEEZ"
       ]

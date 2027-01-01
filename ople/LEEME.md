@@ -15,7 +15,7 @@ Archivos para publicarse en la carpeta `ople/` de `jorgelandab/repositorio-ine-d
 
 `origenes` es la lista de procedencias. En cada acuerdo, campos como `ko`, `to`, `yo` y `fo` son índices de esa lista.
 
-Campos de un acuerdo (se omiten si van vacíos): `id`, `k` (clave), `ko`, `tm` (título), `to`, `y` (año), `yo`, `u` (URL del PDF), `il`, `ft` (fecha tal cual el listado), `f` (fecha ISO publicada), `fo`, `st`/`sf`/`sx` (sesión), `uf`, `fc` (fecha de captura), `fu`/`fuo` (fuente), `op` (nombre del OPLE), `tp`/`og` (tipo y órgano según el título; etiquetas auxiliares), `pl`, `ax` (anexos), `fci`/`fct`/`fco` (fecha corregida; no sustituyen `ft`/`f`), `rmf`/`rmn` (revisión manual: fecha de la revisión, no del acuerdo).
+Campos de un acuerdo (se omiten si van vacíos): `id`, `k` (clave), `ko`, `tm` (título), `to`, `y` (año), `yo`, `u` (URL del PDF), `il`, `ft` (fecha tal cual el listado), `f` (fecha ISO publicada), `fo`, `st`/`sf`/`sx` (sesión), `uf`, `fc` (fecha de captura), `fu`/`fuo` (fuente), `op` (nombre del OPLE), `tp`/`og` (tipo y órgano según el título; etiquetas auxiliares), `pl`, `ax` (anexos), `fci`/`fct`/`fco` (fecha corregida; no sustituyen `ft`/`f`), `rmf`/`rmn` (revisión manual: fecha de la revisión, no del acuerdo). `titulo_auxiliar`, `url_pdf_auxiliar`, `fecha_auxiliar_iso`, `nota_auxiliar_revision` (datos auxiliares; no sustituyen los campos originales).
 
 Las claves, títulos y textos se copian tal como los publica cada OPLE. No se normalizan.
 
